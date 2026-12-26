@@ -83,11 +83,19 @@
 
 | Project | Description | Highlights |
 | :--- | :--- | :--- |
-| 📱 [**mineral_management**](https://github.com/ALexDangCoder/mineral_management) | Enterprise Mining Resource Management mobile application with maps, live filtering, and alert notifications. | `Flutter` `Dart` `BLoC/Cubit` `Clean Architecture` |
-| 🤖 [**demo_scan_body_FlutterWithMediaPipe**](https://github.com/ALexDangCoder/demo_scan_body_FlutterWithMediaPipe) | Real-time on-device AI pose estimation, face landmarks detection, and hand tracking. | `Flutter` `MediaPipe` `Computer Vision` `iOS` |
-| ⚡ [**flutter_base_bloc_cubit_syn**](https://github.com/ALexDangCoder/flutter_base_bloc_cubit_syn) | Production-ready Flutter 3.35+ starter architecture boilerplate with clean separation of layers. | `Flutter 3.35+` `BLoC` `FVM` `CI/CD` |
-| 💎 [**flutter-crypto-trading-wallet**](https://github.com/ALexDangCoder/flutter-crypto-trading-wallet) | Complete Cryptocurrency Trading & Web3 Wallet UI Kit with modern dark theme. | `Flutter` `Dart` `UI/UX` `Crypto` |
-| 🌐 [**ytfsoft_landing_page**](https://github.com/ALexDangCoder/ytfsoft_landing_page) | Landing page for YTF Soft featuring dynamic content management via Google Sheets API. | `React` `Vite` `Tailwind CSS` `Sheets API` |
+| ⌨️ [**RemoteKeys**](https://github.com/ALexDangCoder/RemoteKeys) · [TestFlight](https://testflight.apple.com/join/8dDs1Rxp) | Turns an iPhone into a keyboard, mouse and trackpad for another iPhone, iPad, Mac, PC or Android device, with Vietnamese Telex typing and voice input. | `Swift` `SwiftUI` `Bluetooth HID` |
+| 🐶 **Zoo Dash Math** · [Play now](https://zoo-dash-math.onrender.com) | Multiplayer math racing game for kids: every correct answer moves your pet one step closer to the finish. Play solo, create a room or watch live. | `Node.js` `WebSocket` `Firebase` |
+| 🌐 [**my_portfolio**](https://github.com/ALexDangCoder/my_portfolio) · [Live site](https://alexdangcoder.github.io/my_portfolio/) | Personal portfolio with mobile and web projects, skills and experience. | `React` `GitHub Pages` |
+
+**Private projects** (source not public)
+
+| Project | Description | Highlights |
+| :--- | :--- | :--- |
+| 📱 **mineral_management** | Enterprise Mining Resource Management mobile application with maps, live filtering, and alert notifications. | `Flutter` `Dart` `BLoC/Cubit` `Clean Architecture` |
+| 🤖 **demo_scan_body_FlutterWithMediaPipe** | Real-time on-device AI pose estimation, face landmarks detection, and hand tracking. | `Flutter` `MediaPipe` `Computer Vision` `iOS` |
+| ⚡ **flutter_base_bloc_cubit_syn** | Production-ready Flutter 3.35+ starter architecture boilerplate with clean separation of layers. | `Flutter 3.35+` `BLoC` `FVM` `CI/CD` |
+| 💎 **flutter-crypto-trading-wallet** | Complete Cryptocurrency Trading & Web3 Wallet UI Kit with modern dark theme. | `Flutter` `Dart` `UI/UX` `Crypto` |
+| 🌐 **ytfsoft_landing_page** | Landing page for YTF Soft featuring dynamic content management via Google Sheets API. | `React` `Vite` `Tailwind CSS` `Sheets API` |
 
 ---
 
