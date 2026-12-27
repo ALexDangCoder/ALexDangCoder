@@ -91,6 +91,7 @@
 
 | Project | Description | Highlights |
 | :--- | :--- | :--- |
+| 🪙 **Tapenny** | iPhone expense tracker: tap in an amount or type a sentence like "coffee 45k and grab 62k" and AI splits it into entries. Works offline, with daily, monthly and yearly stats. In English and Vietnamese. | `Swift` `SwiftUI` `Supabase` `Gemini` |
 | 📱 **mineral_management** | Enterprise Mining Resource Management mobile application with maps, live filtering, and alert notifications. | `Flutter` `Dart` `BLoC/Cubit` `Clean Architecture` |
 | 🤖 **demo_scan_body_FlutterWithMediaPipe** | Real-time on-device AI pose estimation, face landmarks detection, and hand tracking. | `Flutter` `MediaPipe` `Computer Vision` `iOS` |
 | ⚡ **flutter_base_bloc_cubit_syn** | Production-ready Flutter 3.35+ starter architecture boilerplate with clean separation of layers. | `Flutter 3.35+` `BLoC` `FVM` `CI/CD` |
