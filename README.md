@@ -21,7 +21,7 @@
 ### 👨‍💻 About Me
 
 - 🔭 **Experience**: **6+ years** designing, building, and deploying scalable mobile apps and backend services.
-- 🚀 **Specialties**: **Flutter**, **Dart**, **iOS (Swift / Objective-C)**, and **Android (Java)**.
+- 🚀 **Specialties**: **Flutter**, **Dart**, **iOS (Swift / SwiftUI / Objective-C)**, and **Android (Java)**.
 - 📐 **Architecture**: Strong expertise in **Clean Architecture**, **BLoC / Cubit / Provider**, Modular Development, and Offline-First Sync.
 - 🤖 **On-Device AI**: Integrating machine learning and computer vision into mobile apps using **Google MediaPipe** (Pose Estimation, Face Landmark, Hand Tracking).
 - 🌐 **Fullstack & Backend**: Experienced in **TypeScript / Node.js**, **Python**, **Go**, and **React**.
@@ -39,6 +39,7 @@
       <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white" alt="Flutter" />
       <img src="https://img.shields.io/badge/Dart-%230175C2.svg?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
       <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+      <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
       <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS" />
       <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
       <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
@@ -63,6 +64,8 @@
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
     </td>
   </tr>
   <tr>
@@ -92,6 +95,8 @@
 | Project | Description | Highlights |
 | :--- | :--- | :--- |
 | 🪙 **Tapenny** | iPhone expense tracker: tap in an amount or type a sentence like "coffee 45k and grab 62k" and AI splits it into entries. Works offline, with daily, monthly and yearly stats. In English and Vietnamese. | `Swift` `SwiftUI` `Supabase` `Gemini` |
+| ⚓ **Moorline** | SSH client for iPhone: sessions that survive dropped connections, jump hosts, voice input and an encrypted key vault. In English and Vietnamese. | `Swift` `SwiftUI` `libssh2` |
+| 🎮 **Tay Đôi** | 21 mini-games for two players on one iPhone, or solo against the computer. | `Swift` `SwiftUI` `SpriteKit` `Supabase` |
 | 📱 **mineral_management** | Enterprise Mining Resource Management mobile application with maps, live filtering, and alert notifications. | `Flutter` `Dart` `BLoC/Cubit` `Clean Architecture` |
 | 🤖 **demo_scan_body_FlutterWithMediaPipe** | Real-time on-device AI pose estimation, face landmarks detection, and hand tracking. | `Flutter` `MediaPipe` `Computer Vision` `iOS` |
 | ⚡ **flutter_base_bloc_cubit_syn** | Production-ready Flutter 3.35+ starter architecture boilerplate with clean separation of layers. | `Flutter 3.35+` `BLoC` `FVM` `CI/CD` |
