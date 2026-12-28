@@ -1,6 +1,7 @@
 <div align="center">
 
-# 👋 Hi there, I'm Alex Dang
+<img src="./assets/banner.svg" width="100%" alt="Hi, I’m Alex Dang. iOS and Flutter apps, web and backend, on-device AI, multiplayer games, SSH and remote tools." />
+
 ### 📱 Senior Mobile Engineer & Fullstack Developer
 
 <p align="center">

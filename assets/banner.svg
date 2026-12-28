@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Hi, I’m Alex Dang</title>
+  <desc id="d">iOS &amp; Flutter apps, web &amp; backend, on-device AI, multiplayer games, SSH &amp; remote tools</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#16161E"/>
+      <stop offset="1" stop-color="#1F2335"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".84" cy=".5" r=".5">
+      <stop stop-color="#7AA2F7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#BB9AF7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="800" height="200" rx="20"/></clipPath>
+    <!-- Two windows, one reel: label on the left, icon on the right -->
+    <clipPath id="windows">
+      <rect x="60" y="114" width="440" height="44"/>
+      <rect x="624" y="52" width="96" height="96" rx="24"/>
+    </clipPath>
+  </defs>
+  <style>
+    .hi { font: 700 54px system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: -2px; fill: #E6EAFB }
+    .label { font: 600 27px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #7DCFFF; stroke: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .reel { animation: roll 15s cubic-bezier(.45, 0, .25, 1) infinite }
+    }
+    /* Row pitch is 100px; row 6 repeats row 1 so the loop has no jump */
+    @keyframes roll {
+      0%, 16% { transform: translateY(0) }
+      20%, 36% { transform: translateY(-100px) }
+      40%, 56% { transform: translateY(-200px) }
+      60%, 76% { transform: translateY(-300px) }
+      80%, 96% { transform: translateY(-400px) }
+      100% { transform: translateY(-500px) }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="800" height="200" fill="url(#bg)"/>
+    <rect width="800" height="200" fill="url(#glow)"/>
+    <g fill="none" stroke="#7DCFFF" stroke-opacity=".2">
+      <circle cx="672" cy="100" r="66"/>
+      <circle cx="672" cy="100" r="86" stroke-dasharray="1 6" stroke-linecap="round"/>
+      <circle cx="672" cy="100" r="112"/>
+      <path d="M672 0v200M530 100h270"/>
+    </g>
+    <circle cx="611" cy="39" r="3.5" fill="#BB9AF7"/>
+    <circle cx="762" cy="167" r="4" fill="#7DCFFF" fill-opacity=".7"/>
+    <rect x="624" y="52" width="96" height="96" rx="24" fill="#1A1B26" stroke="#7DCFFF" stroke-opacity=".5"/>
+
+    <text class="hi" x="38" y="94">Hi, I’m Alex Dang</text>
+    <path d="m42 127 8 8-8 8" fill="none" stroke="#BB9AF7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g clip-path="url(#windows)">
+      <g class="reel" fill="none" stroke="#7DCFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <g id="mobile">
+          <text class="label" x="66" y="144">iOS &amp; Flutter apps</text>
+          <path d="M664 73h16a8 8 0 0 1 8 8v38a8 8 0 0 1-8 8h-16a8 8 0 0 1-8-8V81a8 8 0 0 1 8-8Zm5 46h6"/>
+        </g>
+        <g>
+          <text class="label" x="66" y="244">Web &amp; backend</text>
+          <path d="m658 187-13 13 13 13m28-26 13 13-13 13m-9-32-10 38"/>
+        </g>
+        <g>
+          <text class="label" x="66" y="344">On-device AI</text>
+          <path d="M648 288v-6a6 6 0 0 1 6-6h6m24 0h6a6 6 0 0 1 6 6v6m0 24v6a6 6 0 0 1-6 6h-6m-24 0h-6a6 6 0 0 1-6-6v-6M664 294v2m16-2v2m-18 11q10 8 20 0"/>
+        </g>
+        <g>
+          <text class="label" x="66" y="444">Multiplayer games</text>
+          <path d="M660 384h24a14 14 0 0 1 14 12l2 12a7 7 0 0 1-12 5l-6-7h-20l-6 7a7 7 0 0 1-12-5l2-12a14 14 0 0 1 14-12Zm1 6v8m-4-4h8m14-1h.1m6 4h.1"/>
+        </g>
+        <g>
+          <text class="label" x="66" y="544">SSH &amp; remote tools</text>
+          <path d="M652 480h40a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6h-40a6 6 0 0 1-6-6v-28a6 6 0 0 1 6-6Zm5 12 8 8-8 8m15 0h12"/>
+        </g>
+        <use href="#mobile" y="500"/>
+      </g>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="799" height="199" rx="19.5" fill="none" stroke="#7DCFFF" stroke-opacity=".28"/>
+</svg>
