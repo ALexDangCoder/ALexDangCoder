@@ -89,7 +89,6 @@
 | :--- | :--- | :--- |
 | ⌨️ [**RemoteKeys**](https://github.com/ALexDangCoder/RemoteKeys) · [TestFlight](https://testflight.apple.com/join/8dDs1Rxp) | Turns an iPhone into a keyboard, mouse and trackpad for another iPhone, iPad, Mac, PC or Android device, with Vietnamese Telex typing and voice input. | `Swift` `SwiftUI` `Bluetooth HID` |
 | 🐶 **Zoo Dash Math** · [Play now](https://zoo-dash-math.onrender.com) | Multiplayer math racing game for kids: every correct answer moves your pet one step closer to the finish. Play solo, create a room or watch live. | `Node.js` `WebSocket` `Firebase` |
-| 🌐 [**my_portfolio**](https://github.com/ALexDangCoder/my_portfolio) · [Live site](https://alexdangcoder.github.io/my_portfolio/) | Personal portfolio with mobile and web projects, skills and experience. | `React` `GitHub Pages` |
 
 **Private projects** (source not public)
 
