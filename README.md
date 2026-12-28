@@ -97,7 +97,7 @@
 | :--- | :--- | :--- |
 | 🪙 **Tapenny** | iPhone expense tracker: tap in an amount or type a sentence like "coffee 45k and grab 62k" and AI splits it into entries. Works offline, with daily, monthly and yearly stats. In English and Vietnamese. | `Swift` `SwiftUI` `Supabase` `Gemini` |
 | ⚓ **Moorline** | SSH client for iPhone: sessions that survive dropped connections, jump hosts, voice input and an encrypted key vault. In English and Vietnamese. | `Swift` `SwiftUI` `libssh2` |
-| 🎮 **Tay Đôi** | 21 mini-games for two players on one iPhone, or solo against the computer. | `Swift` `SwiftUI` `SpriteKit` `Supabase` |
+| 🎮 **Tay Đôi** · [TestFlight](https://testflight.apple.com/join/6xyPk77p) | 22 mini-games for two players on one iPhone, or solo against the computer. | `Swift` `SwiftUI` `SpriteKit` `Supabase` |
 | 📱 **mineral_management** | Enterprise Mining Resource Management mobile application with maps, live filtering, and alert notifications. | `Flutter` `Dart` `BLoC/Cubit` `Clean Architecture` |
 | 🤖 **demo_scan_body_FlutterWithMediaPipe** | Real-time on-device AI pose estimation, face landmarks detection, and hand tracking. | `Flutter` `MediaPipe` `Computer Vision` `iOS` |
 | 💎 **flutter-crypto-trading-wallet** | Complete Cryptocurrency Trading & Web3 Wallet UI Kit with modern dark theme. | `Flutter` `Dart` `UI/UX` `Crypto` |
