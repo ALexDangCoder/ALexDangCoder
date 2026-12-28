@@ -100,9 +100,7 @@
 | 🎮 **Tay Đôi** | 21 mini-games for two players on one iPhone, or solo against the computer. | `Swift` `SwiftUI` `SpriteKit` `Supabase` |
 | 📱 **mineral_management** | Enterprise Mining Resource Management mobile application with maps, live filtering, and alert notifications. | `Flutter` `Dart` `BLoC/Cubit` `Clean Architecture` |
 | 🤖 **demo_scan_body_FlutterWithMediaPipe** | Real-time on-device AI pose estimation, face landmarks detection, and hand tracking. | `Flutter` `MediaPipe` `Computer Vision` `iOS` |
-| ⚡ **flutter_base_bloc_cubit_syn** | Production-ready Flutter 3.35+ starter architecture boilerplate with clean separation of layers. | `Flutter 3.35+` `BLoC` `FVM` `CI/CD` |
 | 💎 **flutter-crypto-trading-wallet** | Complete Cryptocurrency Trading & Web3 Wallet UI Kit with modern dark theme. | `Flutter` `Dart` `UI/UX` `Crypto` |
-| 🌐 **ytfsoft_landing_page** | Landing page for YTF Soft featuring dynamic content management via Google Sheets API. | `React` `Vite` `Tailwind CSS` `Sheets API` |
 
 ---
 
