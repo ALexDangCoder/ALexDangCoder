@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Hi, I’m Alex Dang. iOS and Flutter apps, web and backend, on-device AI, multiplayer games, SSH and remote tools." />
+<img src="./assets/banner.svg" width="100%" alt="Alex Dang, Fullstack Engineer, Forward Deployed Engineer. Listen, build across mobile, web, backend and AI, deploy." />
 
-### 📱 Senior Mobile Engineer & Fullstack Developer
+### Fullstack Engineer · Forward Deployed Engineer · Senior Mobile Engineer
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alexdang2000/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -25,7 +25,8 @@
 - 🚀 **Specialties**: **Flutter**, **Dart**, **iOS (Swift / SwiftUI / Objective-C)**, and **Android (Java)**.
 - 📐 **Architecture**: Strong expertise in **Clean Architecture**, **BLoC / Cubit / Provider**, Modular Development, and Offline-First Sync.
 - 🤖 **On-Device AI**: Integrating machine learning and computer vision into mobile apps using **Google MediaPipe** (Pose Estimation, Face Landmark, Hand Tracking).
-- 🌐 **Fullstack & Backend**: Experienced in **TypeScript / Node.js**, **Python**, **Go**, and **React**.
+- 🌐 **Fullstack**: I build the whole product, from **mobile** and **web** to **backend** and **AI**, with **TypeScript / Node.js**, **Python**, **Go** and **React**.
+- 🤝 **Forward Deployed Engineer**: I work directly with customers, turn their problems into working software, and stay with it through deployment.
 - 📍 **Location**: Hanoi, Vietnam
 - 💬 **Ask me about**: Mobile App Architecture, Performance Optimization, Real-time WebSockets & State Management.
 
