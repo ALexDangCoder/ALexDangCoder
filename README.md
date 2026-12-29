@@ -95,7 +95,7 @@
 
 | Project | Description | Highlights |
 | :--- | :--- | :--- |
-| 🪙 **Tapenny** | iPhone expense tracker: tap in an amount or type a sentence like "coffee 45k and grab 62k" and AI splits it into entries. Works offline, with daily, monthly and yearly stats. In English and Vietnamese. | `Swift` `SwiftUI` `Supabase` `Gemini` |
+| 🪙 **Tapenny** · [TestFlight](https://testflight.apple.com/join/h9sufx7s) | iPhone expense tracker: tap in an amount or type a sentence like "coffee 45k and grab 62k" and AI splits it into entries. Works offline, with daily, monthly and yearly stats. In English and Vietnamese. | `Swift` `SwiftUI` `Supabase` `Gemini` |
 | ⚓ **Moorline** · [TestFlight](https://testflight.apple.com/join/VPHJqMpr) | SSH client for iPhone: sessions that survive dropped connections, jump hosts, voice input and an encrypted key vault. In English and Vietnamese. | `Swift` `SwiftUI` `libssh2` |
 | 🎮 **Tay Đôi** · [TestFlight](https://testflight.apple.com/join/6xyPk77p) | 22 mini-games for two players on one iPhone, or solo against the computer. | `Swift` `SwiftUI` `SpriteKit` `Supabase` |
 | 🤖 **demo_scan_body_FlutterWithMediaPipe** | Real-time on-device AI pose estimation, face landmarks detection, and hand tracking. | `Flutter` `MediaPipe` `Computer Vision` `iOS` |
